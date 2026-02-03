@@ -1,0 +1,101 @@
+* {
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  background: #f3e8f7;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.title {
+  margin-bottom: 25px;
+  font-size: 26px;
+}
+
+/* Wrapper */
+.wrapper {
+  position: relative;
+  width: 320px;
+  height: 240px;
+}
+
+/* Letter */
+.letter {
+  position: absolute;
+  width: 280px;
+  height: 170px;
+  background: white;
+  top: 60px;
+  left: 20px;
+  padding: 18px;
+  border-radius: 6px;
+  text-align: center;
+  font-family: "Dancing Script", cursive;
+  font-size: 16px;
+  line-height: 1.5;
+  transform: translateY(70px);
+  opacity: 0;
+  transition: all 0.8s ease;
+  z-index: 1;
+}
+
+/* Envelope base */
+.envelope {
+  position: absolute;
+  width: 320px;
+  height: 190px;
+  bottom: 0;
+  left: 0;
+  z-index: 2;
+}
+
+/* Pocket */
+.pocket {
+  position: absolute;
+  width: 0;
+  height: 0;
+  border-left: 160px solid #f5a3b7;
+  border-right: 160px solid #f5a3b7;
+  border-top: 100px solid transparent;
+  bottom: 0;
+}
+
+/* Flap */
+.flap {
+  position: absolute;
+  width: 0;
+  height: 0;
+  border-left: 160px solid transparent;
+  border-right: 160px solid transparent;
+  border-bottom: 100px solid #f26a8d;
+  top: 0;
+  transform-origin: top;
+  transition: transform 0.8s ease;
+}
+
+/* Buttons */
+.buttons {
+  margin-top: 30px;
+}
+
+button {
+  padding: 10px 22px;
+  margin: 0 10px;
+  font-size: 16px;
+  border-radius: 25px;
+  border: 2px solid #f26a8d;
+  background: white;
+  color: #f26a8d;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #f26a8d;
+  color: white;
+}
